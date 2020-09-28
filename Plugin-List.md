@@ -30,7 +30,7 @@
 
 [Floodgate](https://ci.nukkitx.com/job/GeyserMC/job/Floodgate/job/development/)
 
-[GeyserMC](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)
+[GeyserMC](https://github.com/GeyserMC/Geyser)
 
 [Graves](https://www.spigotmc.org/resources/graves.74208/)
 
