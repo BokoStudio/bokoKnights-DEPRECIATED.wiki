@@ -56,6 +56,8 @@
 
 [Quest](https://www.spigotmc.org/resources/quests.3711/)
 
+[QuestGUI](https://www.spigotmc.org/resources/questsgui.71666/)
+
 [Sentinel](https://ci.citizensnpcs.co/job/Sentinel/)
 
 [Simple Portals](https://github.com/XZot1K/SimplePortals/releases)
